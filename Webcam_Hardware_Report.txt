@@ -1,0 +1,78 @@
+DDD Webcam Hardware Diagnostic v0.26
+Read-only; no settings changed. Flags: 1=auto, 2=manual.
+
+=== Camera ===
+Lenovo 500 RGB Camera
+\\?\usb#vid_17ef&pid_482f&mi_00#6&448cba6&0&0000#{65e8773d-8f56-11d0-a3b9-00a0c9223196}\global
+IAMVideoProcAmp: 0x0
+Brightness: min=-64 max=64 step=1 default=0 capabilities=2 current=9 mode=2
+Contrast: min=0 max=95 step=1 default=0 capabilities=2 current=9 mode=2
+Hue: min=-2000 max=2000 step=1 default=0 capabilities=2 current=0 mode=2
+Saturation: min=0 max=100 step=1 default=64 capabilities=2 current=45 mode=2
+Sharpness: min=1 max=7 step=1 default=2 capabilities=2 current=7 mode=2
+Gamma: min=100 max=300 step=1 default=100 capabilities=2 current=100 mode=2
+ColorEnable: 0x80070490 (range unavailable)
+WhiteBalance: min=2800 max=6500 step=1 default=4600 capabilities=3 current=4600 mode=1
+BacklightCompensation: min=0 max=1 step=1 default=0 capabilities=2 current=0 mode=2
+Gain: 0x80070490 (range unavailable)
+IAMCameraControl: 0x0
+Pan: 0x80070490 (range unavailable)
+Tilt: 0x80070490 (range unavailable)
+Roll: 0x80070490 (range unavailable)
+Zoom: 0x80070490 (range unavailable)
+Exposure: min=-11 max=-2 step=1 default=-6 capabilities=3 current=-6 mode=1
+Iris: 0x80070490 (range unavailable)
+Focus: 0x80070490 (range unavailable)
+IKsTopologyInfo: 0x0
+Topology node count: 5 status=0x0
+Node 0: {DFF229E6-F70F-11D0-B917-00A0C9223196} status=0x0
+Node 1: {DFF229E5-F70F-11D0-B917-00A0C9223196} status=0x0
+Node 2: {941C7AC0-C559-11D0-8A2B-00A0C9255AC1} status=0x0
+Node 3: {941C7AC0-C559-11D0-8A2B-00A0C9255AC1} status=0x0
+Node 4: {DFF229E1-F70F-11D0-B917-00A0C9223196} status=0x0
+Independent RGB gain is not a standard IAMVideoProcAmp property. Vendor extension controls require further investigation.
+
+=== Camera ===
+Integrated Camera
+\\?\usb#vid_04f2&pid_b724&mi_00#6&1ae8f5d2&0&0000#{65e8773d-8f56-11d0-a3b9-00a0c9223196}\global
+IAMVideoProcAmp: 0x0
+Brightness: min=0 max=255 step=1 default=128 capabilities=2 current=128 mode=2
+Contrast: min=0 max=255 step=1 default=32 capabilities=2 current=32 mode=2
+Hue: min=-180 max=180 step=1 default=0 capabilities=2 current=0 mode=2
+Saturation: min=0 max=100 step=1 default=64 capabilities=2 current=64 mode=2
+Sharpness: min=0 max=7 step=1 default=3 capabilities=2 current=3 mode=2
+Gamma: min=90 max=150 step=1 default=120 capabilities=2 current=120 mode=2
+ColorEnable: 0x80070490 (range unavailable)
+WhiteBalance: min=2800 max=6500 step=10 default=4600 capabilities=3 current=4600 mode=1
+BacklightCompensation: min=0 max=2 step=1 default=1 capabilities=2 current=1 mode=2
+Gain: 0x80070490 (range unavailable)
+IAMCameraControl: 0x0
+Pan: 0x80070490 (range unavailable)
+Tilt: 0x80070490 (range unavailable)
+Roll: 0x80070490 (range unavailable)
+Zoom: 0x80070490 (range unavailable)
+Exposure: min=-12 max=-3 step=1 default=-6 capabilities=3 current=-6 mode=1
+Iris: 0x80070490 (range unavailable)
+Focus: 0x80070490 (range unavailable)
+IKsTopologyInfo: 0x0
+Topology node count: 5 status=0x0
+Node 0: {DFF229E6-F70F-11D0-B917-00A0C9223196} status=0x0
+Node 1: {DFF229E5-F70F-11D0-B917-00A0C9223196} status=0x0
+Node 2: {DFF229E1-F70F-11D0-B917-00A0C9223196} status=0x0
+Node 3: {941C7AC0-C559-11D0-8A2B-00A0C9255AC1} status=0x0
+Node 4: {941C7AC0-C559-11D0-8A2B-00A0C9255AC1} status=0x0
+Independent RGB gain is not a standard IAMVideoProcAmp property. Vendor extension controls require further investigation.
+
+=== Camera ===
+Intel Virtual Camera
+IAMVideoProcAmp: 0x80004002
+IAMCameraControl: 0x80004002
+IKsTopologyInfo: 0x80004002
+Independent RGB gain is not a standard IAMVideoProcAmp property. Vendor extension controls require further investigation.
+
+=== Camera ===
+OBS Virtual Camera
+IAMVideoProcAmp: 0x80004002
+IAMCameraControl: 0x80004002
+IKsTopologyInfo: 0x80004002
+Independent RGB gain is not a standard IAMVideoProcAmp property. Vendor extension controls require further investigation.
